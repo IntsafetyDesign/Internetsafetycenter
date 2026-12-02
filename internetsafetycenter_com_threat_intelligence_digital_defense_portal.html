@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InternetSafetyCenter.com | Cyber Threat Intelligence & Digital Defense</title>
+  <meta name="description" content="Real-time cybersecurity news, December 2026 threat briefings, interactive safety checklists, phishing red-flag analyzer, and tax audit security resources." />
+  
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#09090B',
+              900: '#101014',
+              850: '#141417',
+              800: '#1C1C21',
+              700: '#27272E',
+            },
+            crimson: {
+              500: '#EF4444',
+              600: '#DC2626',
+              700: '#B91C1C',
+              800: '#991B1B',
+              950: '#450A0A',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle grid pattern for hero depth */
+    .bg-cyber-grid {
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Custom scrollbar for obsidian aesthetic */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272A;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B91C1C;
+    }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    .pulse-dot::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #EF4444;
+      animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-obsidian-950 text-zinc-100 font-sans antialiased selection:bg-crimson-700 selection:text-white overflow-x-hidden">
+
+  <!-- 1. TOP ALERT BANNER -->
+  <div class="bg-gradient-to-r from-crimson-950 via-crimson-800 to-crimson-950 border-b border-crimson-600/40 text-white px-4 py-2.5 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 text-center sm:text-left">
+        <span class="relative flex h-2.5 w-2.5 shrink-0 pulse-dot">
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-red-400"></span>
+        </span>
+        <span class="font-mono font-bold tracking-wider uppercase text-red-200 bg-black/30 px-2 py-0.5 rounded border border-red-400/30">
+          THREAT LEVEL: ELEVATED
+        </span>
+        <span class="font-medium text-zinc-100">
+          December 2026 Holiday Smishing &amp; AI-Assisted Phishing Surge
+        </span>
+      </div>
+      <a href="#scam-checker" class="inline-flex items-center gap-1.5 font-semibold text-red-100 hover:text-white underline underline-offset-4 transition shrink-0">
+        Scan Suspicious Link / SMS
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-crimson-600 to-crimson-800 p-0.5 shadow-lg shadow-crimson-700/25 group-hover:shadow-crimson-600/40 transition">
+            <div class="w-full h-full bg-obsidian-950 rounded-[10px] flex items-center justify-center">
+              <!-- Custom SVG Shield Icon -->
+              <svg class="w-6 h-6 text-crimson-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L4 5.5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5.5L12 2z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" class="text-white" />
+              </svg>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-base sm:text-lg font-extrabold tracking-tight text-white leading-none">
+              InternetSafety<span class="text-crimson-500">Center</span><span class="text-zinc-500 font-normal text-sm">.com</span>
+            </span>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-zinc-400 mt-1">
+              Threat Intel &amp; Cyber Defense
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <a href="#news-stories" class="px-3.5 py-2 rounded-lg text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">News Stories</a>
+          <a href="#safety-tips" class="px-3.5 py-2 rounded-lg text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">Safety Tips</a>
+          <a href="#scam-checker" class="px-3.5 py-2 rounded-lg text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">Scam Checker</a>
+          <a href="#threat-feeds" class="px-3.5 py-2 rounded-lg text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">Threat Feeds</a>
+          <a href="#tax-audit" class="px-3.5 py-2 rounded-lg text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">Tax &amp; Audit Spotlight</a>
+        </nav>
+
+        <!-- Action & Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <a href="#safety-tips" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-crimson-700 hover:bg-crimson-600 text-white text-sm font-semibold shadow-md shadow-crimson-900/40 transition">
+            <span>Audit Security</span>
+            <span id="navScoreBadge" class="font-mono text-xs bg-black/35 px-1.5 py-0.5 rounded">0%</span>
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Navigation" class="lg:hidden p-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-700 transition">
+            <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-zinc-800/80 space-y-1">
+        <a href="#news-stories" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-zinc-900">Breaking News Stories</a>
+        <a href="#safety-tips" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-zinc-900">Actionable Safety Tips &amp; Checklist</a>
+        <a href="#scam-checker" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-zinc-900">URL / SMS Red-Flag Analyzer</a>
+        <a href="#threat-feeds" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-zinc-900">Live Threat Feeds &amp; Advisories</a>
+        <a href="#tax-audit" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-zinc-900">Tax &amp; Financial Audit Spotlight</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section class="relative overflow-hidden bg-cyber-grid border-b border-zinc-800/80">
+    <!-- Ambient Crimson Glow -->
+    <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[680px] h-[340px] bg-crimson-700/15 blur-[120px] rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-obsidian-850 border border-zinc-800 text-xs font-mono text-zinc-300 mb-6">
+          <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+          <span>DECEMBER 2026 INTELLIGENCE BRIEFING &bull; UPDATED DAILY</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1]">
+          Defending Your Digital Perimeter Against <span class="text-transparent bg-clip-text bg-gradient-to-r from-crimson-500 via-red-400 to-crimson-600">Modern Cyber Threats.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg lg:text-xl text-zinc-400 leading-relaxed max-w-3xl">
+          Real-time threat intelligence, verified breaking cybersecurity advisories, step-by-step consumer and enterprise defense protocols, and dedicated financial &amp; tax audit protection—engineered for immediate action.
+        </p>
+
+        <!-- Primary CTAs -->
+        <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="#news-stories" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-crimson-900/40 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+            Read Latest Threat Briefings
+          </a>
+          <a href="#safety-tips" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-obsidian-850 hover:bg-zinc-800 text-zinc-100 border border-zinc-700/90 font-semibold text-sm sm:text-base transition">
+            <svg class="w-5 h-5 text-crimson-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            Explore Safety Guides
+          </a>
+        </div>
+      </div>
+
+      <!-- Live Telemetry Metrics Strip -->
+      <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-obsidian-850/90 border border-zinc-800 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>ACTIVE ADVISORIES</span>
+            <span class="text-crimson-500 font-bold">DEC 2026</span>
+          </div>
+          <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono">14</div>
+          <div class="mt-1 text-xs text-zinc-400">6 Critical Priority Bulletins</div>
+        </div>
+
+        <div class="bg-obsidian-850/90 border border-zinc-800 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>CISA KEV TRACKED</span>
+            <span class="text-amber-400 font-bold">EXPLOITED</span>
+          </div>
+          <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono">1,248</div>
+          <div class="mt-1 text-xs text-zinc-400">Actively Exploited CVEs</div>
+        </div>
+
+        <div class="bg-obsidian-850/90 border border-zinc-800 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>SMISHING VECTOR</span>
+            <span class="text-crimson-500 font-bold">+184%</span>
+          </div>
+          <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono">USPS / Tax</div>
+          <div class="mt-1 text-xs text-zinc-400">Top Holiday &amp; Year-End Lures</div>
+        </div>
+
+        <div class="bg-obsidian-850/90 border border-zinc-800 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>YOUR POSTURE</span>
+            <span id="heroPostureStatus" class="text-zinc-400 font-bold">UNAUDITED</span>
+          </div>
+          <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-white font-mono" id="heroScoreDisplay">0 / 12</div>
+          <div class="mt-1 text-xs text-zinc-400">
+            <a href="#safety-tips" class="text-crimson-400 hover:underline">Complete interactive checklist &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BREAKING CYBERSECURITY NEWS STORIES -->
+  <section id="news-stories" class="py-16 sm:py-20 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-crimson-500 mb-2">
+            <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+            Verified Threat Briefings &amp; Breaking News
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Breaking Cybersecurity Stories
+          </h2>
+          <p class="mt-2 text-zinc-400 text-sm sm:text-base max-w-2xl">
+            Curated intelligence from federal agencies and security researchers. Open full executive briefings or verify directly at the authoritative source.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="newsFilterTabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter News Stories">
+          <button type="button" data-category="all" class="news-tab active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-crimson-600 text-white border border-crimson-500 transition">
+            All Stories
+          </button>
+          <button type="button" data-category="Threat Intelligence" class="news-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+            Threat Intelligence
+          </button>
+          <button type="button" data-category="Consumer Scams" class="news-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+            Consumer Scams
+          </button>
+          <button type="button" data-category="Enterprise & Gov" class="news-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+            Enterprise &amp; Gov
+          </button>
+          <button type="button" data-category="AI Security" class="news-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+            AI Security
+          </button>
+        </div>
+      </div>
+
+      <!-- News Stories Grid (Populated via JS for clean filtering & modal binding) -->
+      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ACTIONABLE INTERNET SAFETY TIPS & INTERACTIVE CHECKLIST -->
+  <section id="safety-tips" class="py-16 sm:py-20 bg-obsidian-900/50 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Live Safety Score Card -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-10">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-crimson-500 mb-2">
+            <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+            Hardening Protocols &amp; Self-Audit
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Actionable Internet Safety Tips
+          </h2>
+          <p class="mt-2 text-zinc-400 text-sm sm:text-base">
+            Check off each completed defensive control below to audit your real-time security posture. Progress saves automatically in your browser.
+          </p>
+        </div>
+
+        <!-- Live Safety Score Widget -->
+        <div class="lg:col-span-5 bg-obsidian-850 border border-zinc-800 rounded-2xl p-5 sm:p-6 shadow-xl">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-mono uppercase tracking-wider text-zinc-400">Your Live Safety Score</span>
+            <span id="safetyRatingBadge" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-crimson-950 text-crimson-400 border border-crimson-700/50">
+              CRITICAL EXPOSURE
+            </span>
+          </div>
+          <div class="flex items-baseline justify-between mb-3">
+            <div class="text-3xl font-black text-white font-mono">
+              <span id="safetyPercent">0</span>%
+            </div>
+            <div class="text-xs text-zinc-400 font-mono">
+              <span id="checkedCount">0</span> of <span id="totalChecksCount">12</span> Controls Verified
+            </div>
+          </div>
+          <!-- Progress Bar -->
+          <div class="w-full h-3 bg-obsidian-950 rounded-full overflow-hidden border border-zinc-800">
+            <div id="safetyProgressBar" class="h-full bg-gradient-to-r from-crimson-700 via-crimson-500 to-emerald-500 transition-all duration-300 rounded-full" style="width: 0%;"></div>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-xs text-zinc-400">
+            <span>Tip: Aim for 80%+ before holiday shopping or tax filing.</span>
+            <button id="resetChecklistBtn" type="button" class="text-zinc-400 hover:text-crimson-400 underline transition ml-2 shrink-0">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Switcher Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Safety Tip Categories">
+        <button type="button" data-tip-tab="all" class="tip-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-crimson-600 text-white border border-crimson-500 transition">
+          All Defenses (4 Pillars)
+        </button>
+        <button type="button" data-tip-tab="personal" class="tip-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+          Personal &amp; Family
+        </button>
+        <button type="button" data-tip-tab="shopping" class="tip-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+          Online Shopping &amp; Banking
+        </button>
+        <button type="button" data-tip-tab="work" class="tip-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-zinc-300 hover:text-white border border-zinc-800 transition">
+          Work &amp; GRC Hygiene
+        </button>
+      </div>
+
+      <!-- 4 Expandable Step-by-Step Safety Cards -->
+      <div id="safetyCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered by JS with full expandable details + interactive checkboxes -->
+      </div>
+
+      <!-- QUICK URL / MESSAGE RED-FLAG ANALYZER MINI-TOOL -->
+      <div id="scam-checker" class="mt-12 bg-gradient-to-br from-obsidian-850 via-obsidian-850 to-crimson-950/25 border border-zinc-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-zinc-800/80">
+          <div>
+            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-crimson-950/80 border border-crimson-700/40 text-crimson-400 font-mono text-xs font-bold mb-2">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              LOCAL CLIENT-SIDE HEURISTIC SCANNER
+            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white">
+              Quick URL &amp; Message Red-Flag Analyzer
+            </h3>
+            <p class="text-sm text-zinc-400 mt-1">
+              Paste a suspicious SMS delivery notice, IRS email text, or link below to inspect for common phishing indicators. Runs 100% locally in your browser—no data leaves your device.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <button type="button" data-sample="smishing" class="sample-btn px-3 py-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-mono text-zinc-300 transition">
+              Load USPS Smishing Sample
+            </button>
+            <button type="button" data-sample="tax" class="sample-btn px-3 py-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-mono text-zinc-300 transition">
+              Load Tax Audit Lure Sample
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 flex flex-col">
+            <label for="scamInput" class="text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">
+              Suspicious Text Message, Email Snippet, or URL
+            </label>
+            <textarea
+              id="scamInput"
+              rows="4"
+              placeholder="Example: USPS: Your package delivery is suspended due to an incomplete street address. Confirm details within 12 hours at http://usps-redelivery-fee.top/track or pay $3.00 via gift card..."
+              class="w-full rounded-xl bg-obsidian-950 border border-zinc-700 focus:border-crimson-500 focus:ring-2 focus:ring-crimson-500/20 text-zinc-100 placeholder-zinc-600 p-4 text-sm font-mono transition outline-none"
+            ></textarea>
+            <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+              <button id="analyzeScamBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-bold text-sm shadow-lg shadow-crimson-900/30 transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Analyze for Red Flags
+              </button>
+              <button id="clearScamBtn" type="button" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white text-xs font-semibold border border-zinc-800 transition">
+                Clear Input
+              </button>
+            </div>
+          </div>
+
+          <!-- Analysis Output Panel -->
+          <div class="lg:col-span-5 bg-obsidian-950 border border-zinc-800 rounded-xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between pb-3 border-b border-zinc-800/80">
+                <span class="text-xs font-mono uppercase tracking-wider text-zinc-400">Heuristic Risk Verdict</span>
+                <span id="analyzerRiskBadge" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-zinc-800 text-zinc-300">
+                  AWAITING INPUT
+                </span>
+              </div>
+              <div id="analyzerFindings" class="mt-4 space-y-2.5 text-sm text-zinc-400">
+                <p>Enter a suspicious message or URL and click <strong class="text-zinc-200">Analyze for Red Flags</strong> to inspect domain patterns, urgency triggers, and payment demands.</p>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-zinc-800/80 text-xs text-zinc-500 font-mono">
+              Reminder: Forward spam SMS directly to <strong class="text-zinc-300">7726</strong> (SPAM).
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LIVE THREAT INTELLIGENCE FEEDS & REGULATORY ADVISORIES -->
+  <section id="threat-feeds" class="py-16 sm:py-20 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <div class="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-crimson-500 mb-2">
+          <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
+          Authoritative Federal &amp; Industry Portals
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Live Threat Intelligence Feeds &amp; Advisories
+        </h2>
+        <p class="mt-2 text-zinc-400 text-sm sm:text-base">
+          Direct gateways to official vulnerability catalogs, federal cybercrime reporting hubs, and national consumer scam alerts.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Feed 1: CISA KEV -->
+        <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer" class="group bg-obsidian-850 hover:bg-obsidian-800 border border-zinc-800 hover:border-crimson-600/60 rounded-2xl p-6 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-crimson-950 text-crimson-400 border border-crimson-700/40 font-mono text-xs font-bold">
+                CISA.GOV &bull; MANDATORY DIRECTIVE
+              </span>
+              <span class="text-zinc-500 group-hover:text-crimson-400 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-crimson-400 transition">
+              CISA Known Exploited Vulnerabilities (KEV) Catalog
+            </h3>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Authoritative federal ledger of software vulnerabilities with confirmed active exploitation in the wild, including remediation due dates under BOD 22-01.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>SOURCE: U.S. Cybersecurity &amp; Infrastructure Security Agency</span>
+            <span class="text-crimson-400 font-semibold group-hover:translate-x-0.5 transition">Open Catalog &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Feed 2: FBI IC3 -->
+        <a href="https://www.ic3.gov/" target="_blank" rel="noopener noreferrer" class="group bg-obsidian-850 hover:bg-obsidian-800 border border-zinc-800 hover:border-crimson-600/60 rounded-2xl p-6 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-crimson-950 text-crimson-400 border border-crimson-700/40 font-mono text-xs font-bold">
+                IC3.GOV &bull; INCIDENT REPORTING
+              </span>
+              <span class="text-zinc-500 group-hover:text-crimson-400 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-crimson-400 transition">
+              FBI Internet Crime Complaint Center (IC3)
+            </h3>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Official federal intake portal for reporting ransomware, business email compromise (BEC), wire fraud, cryptocurrency scams, and cyber intrusions.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>SOURCE: Federal Bureau of Investigation</span>
+            <span class="text-crimson-400 font-semibold group-hover:translate-x-0.5 transition">File / View Alerts &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Feed 3: FTC Consumer Scam Alerts -->
+        <a href="https://consumer.ftc.gov/scams" target="_blank" rel="noopener noreferrer" class="group bg-obsidian-850 hover:bg-obsidian-800 border border-zinc-800 hover:border-crimson-600/60 rounded-2xl p-6 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-crimson-950 text-crimson-400 border border-crimson-700/40 font-mono text-xs font-bold">
+                FTC.GOV &bull; CONSUMER PROTECTION
+              </span>
+              <span class="text-zinc-500 group-hover:text-crimson-400 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-crimson-400 transition">
+              FTC Consumer Scam Alerts
+            </h3>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Real-time warnings on imposter scams, fake online stores, seasonal delivery fraud, and step-by-step identity recovery instructions.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>SOURCE: Federal Trade Commission</span>
+            <span class="text-crimson-400 font-semibold group-hover:translate-x-0.5 transition">View Alerts &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Feed 4: NIST NVD -->
+        <a href="https://nvd.nist.gov/" target="_blank" rel="noopener noreferrer" class="group bg-obsidian-850 hover:bg-obsidian-800 border border-zinc-800 hover:border-crimson-600/60 rounded-2xl p-6 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-2.5 py-1 rounded-lg bg-crimson-950 text-crimson-400 border border-crimson-700/40 font-mono text-xs font-bold">
+                NIST.GOV &bull; CVE DATABASE
+              </span>
+              <span class="text-zinc-500 group-hover:text-crimson-400 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-crimson-400 transition">
+              NIST National Vulnerability Database (NVD)
+            </h3>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+              U.S. government repository of standards-based vulnerability management data, CVSS severity scores, and CPE software impact matrices.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>SOURCE: National Institute of Standards &amp; Technology</span>
+            <span class="text-crimson-400 font-semibold group-hover:translate-x-0.5 transition">Search CVEs &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TAX & FINANCIAL AUDIT SECURITY SPOTLIGHT -->
+  <section id="tax-audit" class="py-16 sm:py-20 bg-obsidian-900/40 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-crimson-950/60 via-obsidian-850 to-obsidian-950 border border-crimson-700/50 p-6 sm:p-10 lg:p-12 shadow-2xl">
+        <!-- Decorative Corner Glow -->
+        <div class="pointer-events-none absolute -right-20 -top-20 w-80 h-80 bg-crimson-600/15 blur-[90px] rounded-full"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start relative">
+          <!-- Left Narrative & Official IRS Verification Link -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-crimson-950 border border-crimson-600/50 text-xs font-mono font-bold text-red-200 mb-4">
+              <svg class="w-4 h-4 text-crimson-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              YEAR-END &amp; PRE-FILING THREAT ADVISORY
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+              Tax &amp; Financial Audit Security Spotlight
+            </h2>
+
+            <p class="mt-4 text-zinc-300 text-sm sm:text-base leading-relaxed">
+              As year-end payroll and tax preparation begin, threat actors deploy aggressive <strong class="text-white">IRS impersonation lures</strong>, fake <strong class="text-white">CP2000 / audit examination notices</strong>, executive <strong class="text-white">W-2 / 1099 spear-phishing</strong>, and credential-stuffing attacks targeting tax preparers' <strong class="text-white">Electronic Filing Identification Numbers (EFINs)</strong>.
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="bg-obsidian-950/80 border border-zinc-800 rounded-xl p-4">
+                <div class="font-bold text-white mb-1">How the IRS Contacts You</div>
+                <p class="text-zinc-400 text-xs leading-relaxed">
+                  The IRS initiates most audit or balance inquiries via regular mail delivered by the U.S. Postal Service—<strong>never</strong> via unsolicited SMS, social media DM, or demands for gift cards/wire transfers.
+                </p>
+              </div>
+              <div class="bg-obsidian-950/80 border border-zinc-800 rounded-xl p-4">
+                <div class="font-bold text-white mb-1">EFIN &amp; Payroll Protection</div>
+                <p class="text-zinc-400 text-xs leading-relaxed">
+                  CPAs, Enrolled Agents, and HR payroll teams must verify e-Services EFIN usage logs weekly and enforce out-of-band voice verification before releasing bulk W-2 or 1099 records.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-7 flex flex-wrap items-center gap-4">
+              <a href="https://www.irs.gov/help/tax-scams" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-bold text-sm shadow-lg shadow-crimson-950 transition">
+                <span>IRS Tax Scams &amp; Consumer Alerts</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+              <span class="text-xs font-mono text-zinc-400">
+                Report suspicious IRS emails to <strong class="text-zinc-200">phishing@irs.gov</strong>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right 4-Point Audit & Tax Defense Checklist -->
+          <div class="lg:col-span-5 bg-obsidian-950/95 border border-zinc-800 rounded-2xl p-6">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-zinc-800">
+              <h3 class="text-base font-extrabold text-white tracking-tight">
+                4-Point Audit &amp; Tax Defense Checklist
+              </h3>
+              <span class="text-xs font-mono text-crimson-400 font-bold">ESSENTIAL</span>
+            </div>
+
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-crimson-950 border border-crimson-700/60 text-crimson-400 font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">01</span>
+                <div>
+                  <div class="text-sm font-bold text-white">Obtain an IRS Identity Protection PIN (IP PIN)</div>
+                  <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">
+                    Enroll every household taxpayer in the 6-digit IRS IP PIN program to block unauthorized SSN/ITIN e-filing.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-crimson-950 border border-crimson-700/60 text-crimson-400 font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">02</span>
+                <div>
+                  <div class="text-sm font-bold text-white">Verify Audit Notices via IRS Online Account</div>
+                  <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">
+                    Never call phone numbers printed on suspicious PDFs. Log directly into <span class="text-zinc-200 font-mono">irs.gov</span> to verify official notices and balances.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-crimson-950 border border-crimson-700/60 text-crimson-400 font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">03</span>
+                <div>
+                  <div class="text-sm font-bold text-white">Lock Down W-2, 1099 &amp; Payroll Portals</div>
+                  <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">
+                    Enforce phishing-resistant MFA on payroll/HR platforms and require verbal callback confirmation for executive tax document requests.
+                  </p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-crimson-950 border border-crimson-700/60 text-crimson-400 font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">04</span>
+                <div>
+                  <div class="text-sm font-bold text-white">Monitor EFIN &amp; Preparer PTIN Activity</div>
+                  <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">
+                    Tax firms should audit IRS e-Services summaries weekly for unexpected return volume spikes and restrict tax software logins by IP/MFA.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-obsidian-950 text-zinc-400 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-zinc-800/80">
+        <!-- Brand Column -->
+        <div class="lg:col-span-1">
+          <a href="#" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-crimson-700 flex items-center justify-center text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L4 5.5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5.5L12 2z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <span class="text-base font-extrabold text-white">
+              InternetSafety<span class="text-crimson-500">Center</span>.com
+            </span>
+          </a>
+          <p class="mt-4 text-xs leading-relaxed text-zinc-400">
+            Independent cybersecurity intelligence, consumer scam defense, and financial audit protection resources updated for the 2026 threat landscape.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white mb-4">Portal Sections</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#news-stories" class="hover:text-crimson-400 transition">Breaking News Stories</a></li>
+            <li><a href="#safety-tips" class="hover:text-crimson-400 transition">Actionable Safety Checklist</a></li>
+            <li><a href="#scam-checker" class="hover:text-crimson-400 transition">URL &amp; SMS Red-Flag Analyzer</a></li>
+            <li><a href="#threat-feeds" class="hover:text-crimson-400 transition">Live Threat Feeds</a></li>
+            <li><a href="#tax-audit" class="hover:text-crimson-400 transition">Tax &amp; Audit Security Spotlight</a></li>
+          </ul>
+        </div>
+
+        <!-- Emergency Reporting Channels -->
+        <div>
+          <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white mb-4">Emergency Cyber Reporting</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <a href="https://www.ic3.gov/" target="_blank" rel="noopener noreferrer" class="hover:text-crimson-400 transition">
+                FBI Internet Crime Center (IC3.gov)
+              </a>
+            </li>
+            <li>
+              <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer" class="hover:text-crimson-400 transition">
+                FTC Fraud Reporting (ReportFraud.ftc.gov)
+              </a>
+            </li>
+            <li>
+              <a href="https://www.identitytheft.gov/" target="_blank" rel="noopener noreferrer" class="hover:text-crimson-400 transition">
+                Identity Theft Recovery (IdentityTheft.gov)
+              </a>
+            </li>
+            <li class="text-zinc-300 font-mono text-xs pt-1">
+              Spam SMS Carrier Reporting: <span class="bg-crimson-950 text-crimson-300 border border-crimson-700/50 px-2 py-0.5 rounded font-bold">Text 7726</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Credit Freeze Quick Contacts -->
+        <div>
+          <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white mb-4">Credit Bureau Freeze Lines</h4>
+          <ul class="space-y-2 text-xs font-mono text-zinc-400">
+            <li class="flex justify-between border-b border-zinc-900 pb-1.5">
+              <span>Equifax Security Freeze:</span>
+              <span class="text-zinc-200">1-888-298-0045</span>
+            </li>
+            <li class="flex justify-between border-b border-zinc-900 pb-1.5">
+              <span>Experian Security Freeze:</span>
+              <span class="text-zinc-200">1-888-397-3742</span>
+            </li>
+            <li class="flex justify-between pb-1.5">
+              <span>TransUnion Freeze:</span>
+              <span class="text-zinc-200">1-800-916-8800</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+        <p>&copy; 2026 InternetSafetyCenter.com. All rights reserved.</p>
+        <p class="text-center sm:text-right max-w-xl">
+          Disclaimer: Threat briefings and defensive checklists are provided for educational and informational purposes. Always verify official tax, legal, or incident response actions directly with federal authorities or qualified security counsel.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULL-ARTICLE BRIEFING MODAL -->
+  <div id="briefingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-obsidian-850 border border-zinc-700 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <!-- Modal Sticky Header -->
+      <div class="sticky top-0 bg-obsidian-850/95 backdrop-blur border-b border-zinc-800 px-6 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <span id="modalSeverityBadge" class="px-2.5 py-0.5 rounded-md text-xs font-mono font-bold"></span>
+          <span id="modalDate" class="text-xs font-mono text-zinc-400"></span>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close Briefing Modal" class="p-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Modal Content -->
+      <div class="p-6 sm:p-8 space-y-6">
+        <div>
+          <div id="modalCategory" class="text-xs font-mono uppercase tracking-wider text-crimson-400 font-bold mb-1.5"></div>
+          <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-white leading-snug"></h3>
+          <div id="modalSourceLabel" class="mt-2 text-xs text-zinc-400 font-mono"></div>
+        </div>
+
+        <div class="bg-obsidian-950 border border-zinc-800 rounded-xl p-4 sm:p-5">
+          <h4 class="text-xs font-mono uppercase tracking-wider text-crimson-400 font-bold mb-2">Executive Summary</h4>
+          <p id="modalSummary" class="text-sm text-zinc-200 leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-amber-400 font-bold mb-2">Operational &amp; Consumer Impact Analysis</h4>
+          <p id="modalImpact" class="text-sm text-zinc-300 leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold mb-2.5">Recommended Remediation &amp; Defense Steps</h4>
+          <ul id="modalRemediation" class="space-y-2 text-sm text-zinc-300"></ul>
+        </div>
+
+        <div class="pt-4 border-t border-zinc-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+          <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-bold text-sm transition">
+            <span>Verify at Authoritative Source</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+          <button id="closeModalFooterBtn" type="button" class="px-5 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-300 font-semibold text-sm border border-zinc-700 transition">
+            Close Briefing
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION JAVASCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. VERIFIED DECEMBER 2026 CYBERSECURITY NEWS DATA
+    // =========================================================================
+    const NEWS_STORIES = [
+      {
+        id: 'fbi-countershift-2026',
+        title: 'FBI Launches 90-Day "Countershift" Cybersecurity Initiative',
+        date: 'Dec 1, 2026',
+        category: 'Enterprise & Gov',
+        severity: 'HIGH PRIORITY',
+        severityStyle: 'bg-amber-950/80 text-amber-300 border border-amber-600/40',
+        sourceName: 'FBI / IC3 Cyber Division',
+        sourceUrl: 'https://www.ic3.gov/',
+        excerpt: 'Six concrete defensive steps to harden critical infrastructure against persistent intrusions and streamline rapid federal incident reporting.',
+        summary: 'On December 1, 2026, the Federal Bureau of Investigation rolled out Operation Countershift, a 90-day nationwide defensive sprint aimed at critical infrastructure operators, municipal networks, and mid-market enterprises. The initiative establishes a standardized six-step baseline and direct field-office triage channels.',
+        impact: 'Organizations running unpatched edge appliances, legacy VPN concentrators, or flat internal networks face heightened targeting from financially motivated ransomware crews and state-aligned reconnaissance groups.',
+        remediation: [
+          'Enforce phishing-resistant MFA (FIDO2/WebAuthn) across all remote access, VPN, and administrative accounts.',
+          'Audit and patch internet-facing edge devices listed in the CISA Known Exploited Vulnerabilities (KEV) catalog within 72 hours.',
+          'Pre-establish incident reporting contacts with your local FBI Cyber Task Force and IC3.gov prior to an intrusion.',
+          'Verify immutable, offline backups and test full domain recovery procedures.'
+        ]
+      },
+      {
+        id: 'wp-rocket-rce-2026',
+        title: 'Hackers Actively Exploit Critical WP Rocket RCE Flaw',
+        date: 'Dec 1, 2026',
+        category: 'Threat Intelligence',
+        severity: 'CRITICAL CVE',
+        severityStyle: 'bg-crimson-950 text-red-300 border border-crimson-600/50',
+        sourceName: 'The Hacker News',
+        sourceUrl: 'https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html',
+        excerpt: 'Unauthenticated remote code execution vulnerability targeting WordPress caching installations; immediate plugin update required.',
+        summary: 'Security researchers have observed automated exploit campaigns targeting an unauthenticated remote code execution (RCE) vulnerability in vulnerable versions of the popular WP Rocket WordPress performance plugin. Attackers are injecting rogue administrator accounts and payment-skimming scripts.',
+        impact: 'Any e-commerce or informational WordPress site running an unpatched release is susceptible to full server takeover, database exfiltration, and checkout skimming during peak December traffic.',
+        remediation: [
+          'Immediately update WP Rocket to the latest vendor-patched release via the WordPress dashboard or WP-CLI.',
+          'Audit WordPress wp_users tables for unauthorized administrator accounts created after November 28, 2026.',
+          'Rotate database credentials, WordPress security salts, and payment gateway API keys if suspicious files are detected.',
+          'Enable Web Application Firewall (WAF) virtual patching rules blocking anomalous cache-configuration requests.'
+        ]
+      },
+      {
+        id: 'usps-fbi-holiday-smishing-2026',
+        title: 'USPS & FBI Warn of Surge in Holiday Delivery Smishing & Fake Retailers',
+        date: 'Nov 30, 2026',
+        category: 'Consumer Scams',
+        severity: 'ACTIVE SURGE',
+        severityStyle: 'bg-crimson-950 text-red-300 border border-crimson-600/50',
+        sourceName: 'U.S. Postal Inspection Service / USPS Newsroom',
+        sourceUrl: 'https://about.usps.com/newsroom/local-releases/ca/2026/1130-usps-read-to-help-businesses-meet-cyber-monday-demand.htm',
+        excerpt: '"Don\'t Get Hit by Holiday Crime" advisory warns consumers against fake package redelivery fee texts and spoofed tracking domains.',
+        summary: 'Alongside Cyber Monday and December shipping peaks, the U.S. Postal Inspection Service and FBI issued joint warnings regarding mass SMS phishing ("smishing") campaigns impersonating USPS, UPS, and FedEx. Messages falsely claim a package cannot be delivered without an address confirmation and small fee.',
+        impact: 'Victims who click embedded links are routed to convincing mobile phishing kits designed to harvest credit card numbers, CVVs, and banking credentials in real time.',
+        remediation: [
+          'Never click tracking or redelivery links inside unexpected text messages—USPS does not send unsolicited SMS links.',
+          'Verify shipments solely by typing tracking numbers manually into official carrier websites or verified mobile apps.',
+          'Forward suspicious delivery texts to 7726 (SPAM) and report postal fraud to the U.S. Postal Inspection Service.',
+          'Enable real-time SMS/push transaction alerts on all credit and debit cards.'
+        ]
+      },
+      {
+        id: 'global-affairs-canada-ai-attack-2026',
+        title: 'Global Affairs Canada Probes Suspected AI-Assisted Cyberattack on Export Portal',
+        date: 'Dec 1, 2026',
+        category: 'AI Security',
+        severity: 'CRITICAL INTEL',
+        severityStyle: 'bg-crimson-950 text-red-300 border border-crimson-600/50',
+        sourceName: 'Global Affairs / Cyber Incident Advisory',
+        sourceUrl: 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog',
+        excerpt: 'Agentic AI tooling observed accelerating reconnaissance and intrusion speed against government trade and export control systems.',
+        summary: 'Canadian authorities are investigating a targeted intrusion affecting export control portal infrastructure, with forensic telemetry indicating automated, AI-assisted vulnerability chaining and rapid lateral movement that compressed traditional dwell times from days to minutes.',
+        impact: 'Demonstrates that adversaries are operationalizing autonomous AI agents to discover API flaws and craft tailored spear-phishing lures faster than manual SOC triage cycles.',
+        remediation: [
+          'Deploy automated behavioral anomaly detection on authentication endpoints and API gateways to flag machine-speed enumeration.',
+          'Enforce strict rate limiting, mutual TLS (mTLS), and schema validation on external government and B2B portals.',
+          'Segment sensitive trade, compliance, and export-control databases from public web tiers.',
+          'Conduct tabletop exercises specifically testing rapid containment (<15 minutes) of automated credential abuse.'
+        ]
+      },
+      {
+        id: 'doe-ceser-energy-cloud-profile-2026',
+        title: 'DOE CESER Releases Energy Sector Cloud Cybersecurity Profile',
+        date: 'Dec 1, 2026',
+        category: 'Enterprise & Gov',
+        severity: 'ADVISORY',
+        severityStyle: 'bg-sky-950 text-sky-300 border border-sky-600/40',
+        sourceName: 'U.S. Department of Energy (CESER)',
+        sourceUrl: 'https://www.energy.gov/ceser/articles/ceser-releases-energy-sector-cloud-cybersecurity-profile',
+        excerpt: 'Risk-informed architectural guidance for securely integrating cloud services into operational technology (OT) and grid environments.',
+        summary: 'The U.S. Department of Energy\'s Office of Cybersecurity, Energy Security, and Emergency Response (CESER) published the Energy Sector Cloud Cybersecurity Profile, establishing clear shared-responsibility controls for utilities migrating telemetry and analytics to cloud platforms.',
+        impact: 'Improperly bridged IT/cloud interfaces can expose industrial control systems (ICS) and operational technology (OT) to ransomware propagation or unauthorized telemetry manipulation.',
+        remediation: [
+          'Implement unidirectional security gateways or strictly brokered DMZs between cloud analytics and OT/ICS networks.',
+          'Map cloud provider shared-responsibility boundaries against NIST Cybersecurity Framework (CSF) 2.0 controls.',
+          'Require hardware-backed MFA and just-in-time privileged access for all cloud-to-OT administrative consoles.',
+          'Continuously monitor cloud storage buckets and IAM policies for misconfigurations.'
+        ]
+      },
+      {
+        id: 'holiday-ai-storefront-scams-2026',
+        title: 'Holiday Phishing & AI-Generated Storefront Scams Spike',
+        date: 'Nov 2026',
+        category: 'Consumer Scams',
+        severity: 'CONSUMER ALERT',
+        severityStyle: 'bg-amber-950/80 text-amber-300 border border-amber-600/40',
+        sourceName: 'National Cybersecurity Alliance (StaySafeOnline.org)',
+        sourceUrl: 'https://www.staysafeonline.org/articles/safe-online-holiday-shopping-9-tips-to-avoid-scams-in-2026',
+        excerpt: 'How cybercriminals use lookalike domains, social media ads, and AI-generated product mockups to harvest payment credentials.',
+        summary: 'The National Cybersecurity Alliance reports a sharp rise in fraudulent e-commerce storefronts built with generative AI product imagery, fabricated customer reviews, and typosquatted brand domains promoted via social media ads.',
+        impact: 'Shoppers lured by steep seasonal discounts either never receive merchandise or suffer direct payment card compromise and identity theft.',
+        remediation: [
+          'Inspect domain spelling carefully—watch for extra hyphens, ".top/.shop/.xyz" lookalikes, or recently registered domains.',
+          'Use virtual credit card numbers or trusted digital wallets rather than entering debit card details on unfamiliar sites.',
+          'Never pay for online purchases via wire transfer, cryptocurrency, Zelle/Venmo to strangers, or prepaid gift cards.',
+          'Verify independent domain age and customer complaints before purchasing from social media advertisements.'
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. ACTIONABLE SAFETY TIPS & INTERACTIVE CHECKLIST DATA
+    // =========================================================================
+    const SAFETY_PILLARS = [
+      {
+        id: 'pillar-phishing',
+        category: 'personal',
+        badge: 'PERSONAL & FAMILY',
+        title: 'Phishing & Smishing Defense',
+        subtitle: 'Neutralize SMS delivery lures, spoofed emails, and urgent social engineering.',
+        checks: [
+          {
+            id: 'chk-sms-links',
+            label: 'Never click package tracking or account alerts inside SMS texts',
+            detail: 'Always navigate directly to official carrier or bank apps/bookmarks instead of tapping embedded message URLs.'
+          },
+          {
+            id: 'chk-7726',
+            label: 'Forward suspicious texts to 7726 (SPAM) & block senders',
+            detail: 'Reporting spam SMS to 7726 alerts mobile carriers to block malicious smishing campaigns network-wide.'
+          },
+          {
+            id: 'chk-sender-domain',
+            label: 'Inspect full sender email addresses beyond the display name',
+            detail: 'Attackers spoof display names like "IRS Support" or "USPS"; always expand the header to verify the true domain.'
+          }
+        ]
+      },
+      {
+        id: 'pillar-identity',
+        category: 'personal',
+        badge: 'PERSONAL & FAMILY',
+        title: 'Identity & Authentication Hardening',
+        subtitle: 'Lock down primary email, banking, and credit files against account takeover.',
+        checks: [
+          {
+            id: 'chk-fido2',
+            label: 'Enforce phishing-resistant MFA (Passkeys / FIDO2) over SMS 2FA',
+            detail: 'Upgrade critical email, banking, and cloud accounts from SMS codes to Passkeys, hardware security keys, or authenticator apps.'
+          },
+          {
+            id: 'chk-pwd-mgr',
+            label: 'Use a password manager with unique 16+ character passwords',
+            detail: 'Eliminate password reuse so a single third-party retail breach cannot compromise your email or financial logins.'
+          },
+          {
+            id: 'chk-credit-freeze',
+            label: 'Freeze credit files at Equifax, Experian, and TransUnion',
+            detail: 'A free security freeze prevents criminals from opening new credit lines or loans even if your SSN is exposed.'
+          }
+        ]
+      },
+      {
+        id: 'pillar-financial',
+        category: 'shopping',
+        badge: 'ONLINE SHOPPING & BANKING',
+        title: 'Financial & Transaction Protection',
+        subtitle: 'Isolate payment exposure during holiday shopping and year-end transfers.',
+        checks: [
+          {
+            id: 'chk-push-alerts',
+            label: 'Enable real-time push alerts on all bank & credit card accounts',
+            detail: 'Set alerts for every card-not-present transaction over $1 so unauthorized charges are caught within seconds.'
+          },
+          {
+            id: 'chk-virtual-cards',
+            label: 'Use virtual card numbers or credit cards instead of debit cards',
+            detail: 'Virtual cards with merchant locks and spending caps prevent attackers from draining your checking account.'
+          },
+          {
+            id: 'chk-no-giftcards',
+            label: 'Enforce a zero-tolerance rule for gift card, crypto, or wire demands',
+            detail: 'No legitimate government agency, utility, or delivery carrier will ever demand payment via gift cards or cryptocurrency.'
+          }
+        ]
+      },
+      {
+        id: 'pillar-hygiene',
+        category: 'work',
+        badge: 'WORK & GRC HYGIENE',
+        title: 'Device & Network Hygiene',
+        subtitle: 'Close software vulnerabilities and harden home/remote office networks.',
+        checks: [
+          {
+            id: 'chk-auto-patch',
+            label: 'Enable automatic OS, browser, and mobile security updates',
+            detail: 'Rapidly patching browsers and operating systems blocks zero-day drive-by exploits.'
+          },
+          {
+            id: 'chk-upnp',
+            label: 'Disable UPnP on home/SOHO routers & change default admin passwords',
+            detail: 'Disabling Universal Plug and Play stops malware on IoT devices from opening inbound firewall ports automatically.'
+          },
+          {
+            id: 'chk-domain-verify',
+            label: 'Verify exact domain spelling & HTTPS before entering credentials',
+            detail: 'Check for subtle typosquatting (e.g., paypa1.com or irs-gov-portal.net) before submitting login or tax forms.'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = 'isc_safety_checklist_v1';
+    let checkedItems = new Set();
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      if (Array.isArray(saved)) {
+        checkedItems = new Set(saved);
+      }
+    } catch (e) {
+      checkedItems = new Set();
+    }
+
+    function saveChecklistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(checkedItems)));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    // =========================================================================
+    // 4. RENDER NEWS STORIES & MODAL INTERACTIONS
+    // =========================================================================
+    const newsGrid = document.getElementById('newsGrid');
+    const newsTabs = document.querySelectorAll('.news-tab');
+
+    function renderNews(filterCategory = 'all') {
+      const filtered = filterCategory === 'all'
+        ? NEWS_STORIES
+        : NEWS_STORIES.filter(story => story.category === filterCategory);
+
+      newsGrid.innerHTML = filtered.map(story => `
+        <article class="bg-obsidian-850 border border-zinc-800 hover:border-zinc-700 rounded-2xl p-6 flex flex-col justify-between shadow-lg transition group">
+          <div>
+            <!-- Top Metadata Row -->
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold ${story.severityStyle}">
+                ${story.severity}
+              </span>
+              <time class="text-xs font-mono text-zinc-400">${story.date}</time>
+            </div>
+
+            <!-- Category Tag -->
+            <div class="text-xs font-mono text-crimson-400 font-semibold mb-1.5">
+              ${story.category}
+            </div>
+
+            <!-- Headline -->
+            <h3 class="text-lg font-extrabold text-white group-hover:text-crimson-400 transition leading-snug">
+              ${story.title}
+            </h3>
+
+            <!-- Excerpt -->
+            <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+              ${story.excerpt}
+            </p>
+          </div>
+
+          <!-- Source Attribution & Dual Actions -->
+          <div class="mt-6 pt-4 border-t border-zinc-800/80">
+            <div class="text-[11px] font-mono text-zinc-500 mb-3 truncate" title="${story.sourceName}">
+              SOURCE: <span class="text-zinc-300">${story.sourceName}</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <button
+                type="button"
+                data-story-id="${story.id}"
+                class="open-briefing-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-crimson-700 hover:bg-crimson-600 text-white text-xs font-bold transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Read Full Briefing
+              </button>
+              <a
+                href="${story.sourceUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open external source for ${story.title}"
+                class="inline-flex items-center justify-center gap-1 px-3 py-2.5 rounded-xl bg-obsidian-950 hover:bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white text-xs font-semibold transition shrink-0"
+              >
+                <span>Source</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      // Attach Modal Open Listeners
+      document.querySelectorAll('.open-briefing-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const story = NEWS_STORIES.find(s => s.id === btn.dataset.storyId);
+          if (story) openBriefingModal(story);
+        });
+      });
+    }
+
+    newsTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        newsTabs.forEach(t => {
+          t.classList.remove('bg-crimson-600', 'text-white', 'border-crimson-500');
+          t.classList.add('bg-obsidian-850', 'text-zinc-300', 'border-zinc-800');
+        });
+        tab.classList.remove('bg-obsidian-850', 'text-zinc-300', 'border-zinc-800');
+        tab.classList.add('bg-crimson-600', 'text-white', 'border-crimson-500');
+        renderNews(tab.dataset.category);
+      });
+    });
+
+    // Modal Controls
+    const briefingModal = document.getElementById('briefingModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const closeModalFooterBtn = document.getElementById('closeModalFooterBtn');
+
+    function openBriefingModal(story) {
+      document.getElementById('modalSeverityBadge').className = `px-2.5 py-0.5 rounded-md text-xs font-mono font-bold ${story.severityStyle}`;
+      document.getElementById('modalSeverityBadge').textContent = story.severity;
+      document.getElementById('modalDate').textContent = story.date;
+      document.getElementById('modalCategory').textContent = story.category;
+      document.getElementById('modalTitle').textContent = story.title;
+      document.getElementById('modalSourceLabel').textContent = `Authoritative Attribution: ${story.sourceName}`;
+      document.getElementById('modalSummary').textContent = story.summary;
+      document.getElementById('modalImpact').textContent = story.impact;
+      document.getElementById('modalExternalLink').href = story.sourceUrl;
+
+      const remList = document.getElementById('modalRemediation');
+      remList.innerHTML = story.remediation.map(step => `
+        <li class="flex items-start gap-2.5">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+          <span>${step}</span>
+        </li>
+      `).join('');
+
+      briefingModal.classList.remove('hidden');
+      briefingModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBriefingModal() {
+      briefingModal.classList.add('hidden');
+      briefingModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    closeModalBtn.addEventListener('click', closeBriefingModal);
+    closeModalFooterBtn.addEventListener('click', closeBriefingModal);
+    briefingModal.addEventListener('click', (e) => {
+      if (e.target === briefingModal) closeBriefingModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !briefingModal.classList.contains('hidden')) {
+        closeBriefingModal();
+      }
+    });
+
+    // =========================================================================
+    // 5. RENDER SAFETY TIPS CHECKLIST & LIVE POSTURE SCORE
+    // =========================================================================
+    const safetyCardsContainer = document.getElementById('safetyCardsContainer');
+    const tipTabs = document.querySelectorAll('.tip-tab');
+
+    function updateSafetyScoreUI() {
+      const totalChecks = SAFETY_PILLARS.reduce((acc, p) => acc + p.checks.length, 0);
+      const completed = checkedItems.size;
+      const pct = Math.round((completed / totalChecks) * 100);
+
+      document.getElementById('safetyPercent').textContent = pct;
+      document.getElementById('checkedCount').textContent = completed;
+      document.getElementById('totalChecksCount').textContent = totalChecks;
+      document.getElementById('safetyProgressBar').style.width = `${pct}%`;
+
+      // Update Nav & Hero Badges
+      document.getElementById('navScoreBadge').textContent = `${pct}%`;
+      document.getElementById('heroScoreDisplay').textContent = `${completed} / ${totalChecks}`;
+
+      const ratingBadge = document.getElementById('safetyRatingBadge');
+      const heroStatus = document.getElementById('heroPostureStatus');
+
+      if (pct === 0) {
+        ratingBadge.textContent = 'UNAUDITED';
+        ratingBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-zinc-800 text-zinc-300 border border-zinc-700';
+        heroStatus.textContent = 'UNAUDITED';
+        heroStatus.className = 'text-zinc-400 font-bold';
+      } else if (pct < 50) {
+        ratingBadge.textContent = 'HIGH EXPOSURE';
+        ratingBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-crimson-950 text-crimson-400 border border-crimson-700/50';
+        heroStatus.textContent = 'AT RISK';
+        heroStatus.className = 'text-crimson-500 font-bold';
+      } else if (pct < 85) {
+        ratingBadge.textContent = 'MODERATE DEFENSE';
+        ratingBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-amber-950 text-amber-300 border border-amber-600/40';
+        heroStatus.textContent = 'HARDENING';
+        heroStatus.className = 'text-amber-400 font-bold';
+      } else {
+        ratingBadge.textContent = 'HARDENED PERIMETER';
+        ratingBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-emerald-950 text-emerald-300 border border-emerald-600/40';
+        heroStatus.textContent = 'HARDENED';
+        heroStatus.className = 'text-emerald-400 font-bold';
+      }
+    }
+
+    function renderSafetyPillars(filter = 'all') {
+      const visiblePillars = filter === 'all'
+        ? SAFETY_PILLARS
+        : SAFETY_PILLARS.filter(p => p.category === filter);
+
+      safetyCardsContainer.innerHTML = visiblePillars.map(pillar => {
+        const pillarDone = pillar.checks.filter(c => checkedItems.has(c.id)).length;
+        return `
+          <div class="bg-obsidian-850 border border-zinc-800 rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-crimson-950/80 border border-crimson-700/40 text-crimson-400 font-mono text-[11px] font-bold">
+                  ${pillar.badge}
+                </span>
+                <span class="text-xs font-mono text-zinc-400">
+                  <strong class="text-white">${pillarDone}/${pillar.checks.length}</strong> Verified
+                </span>
+              </div>
+              <h3 class="text-xl font-extrabold text-white">${pillar.title}</h3>
+              <p class="mt-1 text-sm text-zinc-400">${pillar.subtitle}</p>
+
+              <!-- Interactive Checklist Items -->
+              <div class="mt-5 space-y-3">
+                ${pillar.checks.map(chk => {
+                  const isChecked = checkedItems.has(chk.id);
+                  return `
+                    <div class="rounded-xl border ${isChecked ? 'bg-emerald-950/15 border-emerald-700/40' : 'bg-obsidian-950/90 border-zinc-800'} p-3.5 transition">
+                      <label class="flex items-start gap-3 cursor-pointer select-none">
+                        <input
+                          type="checkbox"
+                          data-check-id="${chk.id}"
+                          ${isChecked ? 'checked' : ''}
+                          class="safety-checkbox mt-1 w-4 h-4 rounded border-zinc-600 bg-obsidian-900 text-crimson-600 focus:ring-crimson-500 focus:ring-offset-0 cursor-pointer"
+                        />
+                        <div class="flex-1">
+                          <div class="text-sm font-semibold ${isChecked ? 'text-emerald-200 line-through decoration-emerald-500/60' : 'text-zinc-100'}">
+                            ${chk.label}
+                          </div>
+                          <p class="mt-1 text-xs text-zinc-400 leading-relaxed">
+                            ${chk.detail}
+                          </p>
+                        </div>
+                      </label>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Attach Checkbox Listeners
+      document.querySelectorAll('.safety-checkbox').forEach(box => {
+        box.addEventListener('change', (e) => {
+          const id = e.target.dataset.checkId;
+          if (e.target.checked) {
+            checkedItems.add(id);
+          } else {
+            checkedItems.delete(id);
+          }
+          saveChecklistState();
+          updateSafetyScoreUI();
+          const activeTab = document.querySelector('.tip-tab.active');
+          renderSafetyPillars(activeTab ? activeTab.dataset.tipTab : 'all');
+        });
+      });
+    }
+
+    tipTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tipTabs.forEach(t => {
+          t.classList.remove('active', 'bg-crimson-600', 'text-white', 'border-crimson-500');
+          t.classList.add('bg-obsidian-850', 'text-zinc-300', 'border-zinc-800');
+        });
+        tab.classList.add('active', 'bg-crimson-600', 'text-white', 'border-crimson-500');
+        tab.classList.remove('bg-obsidian-850', 'text-zinc-300', 'border-zinc-800');
+        renderSafetyPillars(tab.dataset.tipTab);
+      });
+    });
+
+    document.getElementById('resetChecklistBtn').addEventListener('click', () => {
+      checkedItems.clear();
+      saveChecklistState();
+      updateSafetyScoreUI();
+      const activeTab = document.querySelector('.tip-tab.active');
+      renderSafetyPillars(activeTab ? activeTab.dataset.tipTab : 'all');
+    });
+
+    // =========================================================================
+    // 6. QUICK URL / MESSAGE RED-FLAG ANALYZER
+    // =========================================================================
+    const scamInput = document.getElementById('scamInput');
+    const analyzeScamBtn = document.getElementById('analyzeScamBtn');
+    const clearScamBtn = document.getElementById('clearScamBtn');
+    const analyzerRiskBadge = document.getElementById('analyzerRiskBadge');
+    const analyzerFindings = document.getElementById('analyzerFindings');
+
+    const SCAM_SAMPLES = {
+      smishing: 'USPS Alert: Your parcel US9514901185421 is held at the distribution hub due to an invalid zip code. Confirm your address within 12 hours at http://usps-track-redelivery.top/confirm or pay a $3.00 redelivery fee.',
+      tax: 'FINAL NOTICE: IRS Audit Division flagged discrepancies on your 2026 tax filing. Immediate warrant/levy action will begin within 24 hours unless you verify your SSN and settle via prepaid gift card or wire at http://198.51.100.42/irs-audit-portal.'
+    };
+
+    document.querySelectorAll('.sample-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        scamInput.value = SCAM_SAMPLES[btn.dataset.sample] || '';
+        runScamAnalysis();
+      });
+    });
+
+    function runScamAnalysis() {
+      const raw = scamInput.value.trim();
+      if (!raw) {
+        analyzerRiskBadge.textContent = 'AWAITING INPUT';
+        analyzerRiskBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-zinc-800 text-zinc-300';
+        analyzerFindings.innerHTML = '<p>Please paste a text message, email snippet, or URL above to inspect for phishing indicators.</p>';
+        return;
+      }
+
+      const text = raw.toLowerCase();
+      const flags = [];
+
+      // 1. Urgency / Coercion Triggers
+      if (/\b(urgent|immediately|suspended|within 12 hours|within 24 hours|final notice|warrant|levy|account locked|action required|expires today)\b/i.test(text)) {
+        flags.push({
+          level: 'HIGH',
+          label: 'Artificial Urgency / Coercion Language',
+          detail: 'Uses countdown deadlines or threats of suspension/legal action to bypass critical thinking.'
+        });
+      }
+
+      // 2. Payment / Gift Card / Crypto Demands
+      if (/\b(gift card|prepaid|crypto|bitcoin|wire transfer|zelle|venmo|redelivery fee|customs fee|\$\d+\.\d{2})\b/i.test(text)) {
+        flags.push({
+          level: 'CRITICAL',
+          label: 'Unusual Fee or Non-Reversible Payment Demand',
+          detail: 'Legitimate carriers and tax agencies never demand small redelivery fees via SMS links, gift cards, or wire transfers.'
+        });
+      }
+
+      // 3. Raw IP Address URL or Non-HTTPS
+      if (/http:\/\/\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}/i.test(text) || /http:\/\//i.test(text)) {
+        flags.push({
+          level: 'HIGH',
+          label: 'Unencrypted HTTP or Raw IP-Based URL Detected',
+          detail: 'Legitimate financial, postal, and government portals never host login or payment forms on raw IP addresses or plain HTTP.'
+        });
+      }
+
+      // 4. High-Risk / Abused Top-Level Domains or Brand Spoofing
+      if (/\.(top|xyz|club|vip|click|link|icu|shop|info)\b/i.test(text) || /(usps-|irs-|fedex-|ups-|paypal-|apple-|bank-)[a-z0-9-]+\./i.test(text)) {
+        flags.push({
+          level: 'CRITICAL',
+          label: 'Suspicious TLD or Brand-Spoofing Subdomain/Domain',
+          detail: 'Hyphenated brand lookalikes (e.g., usps-track-...) or non-official TLDs (.top, .xyz, .icu) are primary hallmarks of phishing kits.'
+        });
+      }
+
+      // 5. URL Shorteners
+      if (/\b(bit\.ly|tinyurl\.com|t\.co|rb\.gy|is\.gd|cutt\.ly)\b/i.test(text)) {
+        flags.push({
+          level: 'MEDIUM',
+          label: 'Obfuscated URL Shortener',
+          detail: 'Shortened links conceal the true destination domain; legitimate institutions use official branded domains.'
+        });
+      }
+
+      // 6. Sensitive Credential / PII Request
+      if (/\b(ssn|social security|routing number|cvv|pin|password|verify your identity|confirm your address)\b/i.test(text)) {
+        flags.push({
+          level: 'HIGH',
+          label: 'Sensitive Identity or Financial Credential Harvesting',
+          detail: 'Requests personal identifiers, card security codes, or address confirmation via an unsolicited prompt.'
+        });
+      }
+
+      if (flags.length >= 2) {
+        analyzerRiskBadge.textContent = `HIGH SCAM PROBABILITY (${flags.length} FLAGS)`;
+        analyzerRiskBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-crimson-950 text-red-300 border border-crimson-600/50';
+      } else if (flags.length === 1) {
+        analyzerRiskBadge.textContent = 'SUSPICIOUS (1 RED FLAG)';
+        analyzerRiskBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-amber-950 text-amber-300 border border-amber-600/40';
+      } else {
+        analyzerRiskBadge.textContent = 'NO OBVIOUS HEURISTIC FLAGS';
+        analyzerRiskBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-emerald-950 text-emerald-300 border border-emerald-600/40';
+      }
+
+      if (flags.length > 0) {
+        analyzerFindings.innerHTML = flags.map(f => `
+          <div class="p-2.5 rounded-lg bg-obsidian-900 border border-zinc-800">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-white">${f.label}</span>
+              <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded ${f.level === 'CRITICAL' ? 'bg-crimson-950 text-crimson-400' : 'bg-amber-950 text-amber-300'}">${f.level}</span>
+            </div>
+            <p class="text-xs text-zinc-400 mt-1">${f.detail}</p>
+          </div>
+        `).join('');
+      } else {
+        analyzerFindings.innerHTML = `
+          <div class="p-3 rounded-lg bg-obsidian-900 border border-zinc-800 text-xs text-zinc-300 leading-relaxed">
+            No common smishing keywords, raw IP links, or high-risk TLDs were detected in this snippet. <strong class="text-white">Always verify independently</strong> via official apps or known bookmarks before entering sensitive data.
+          </div>
+        `;
+      }
+    }
+
+    analyzeScamBtn.addEventListener('click', runScamAnalysis);
+    clearScamBtn.addEventListener('click', () => {
+      scamInput.value = '';
+      runScamAnalysis();
+    });
+
+    // =========================================================================
+    // 7. MOBILE NAVIGATION TOGGLE & INITIALIZATION
+    // =========================================================================
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', !isHidden);
+      menuIconOpen.classList.toggle('hidden', isHidden);
+      menuIconClose.classList.toggle('hidden', !isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // Initial Render
+    renderNews('all');
+    renderSafetyPillars('all');
+    updateSafetyScoreUI();
+  </script>
+</body>
+</html>
